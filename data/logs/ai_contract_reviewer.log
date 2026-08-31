@@ -1,0 +1,144 @@
+2026-08-27 22:50:14,469 INFO Parsed TXT: sample.txt
+2026-08-27 22:50:45,844 INFO Starting analysis for demo_contract.txt with contract_id aa297f35-29b8-430a-bb76-92a52fcec7ad
+2026-08-27 22:50:45,916 INFO Parsed TXT: demo_contract.txt
+2026-08-27 22:51:16,085 INFO Saved FAISS index for contract aa297f35-29b8-430a-bb76-92a52fcec7ad
+2026-08-27 22:51:51,767 INFO Starting analysis for demo_contract.txt with contract_id 8167e816-4d77-4724-a16e-fa47540d8378
+2026-08-27 22:51:51,825 INFO Parsed TXT: demo_contract.txt
+2026-08-27 22:51:59,605 INFO Saved FAISS index for contract 8167e816-4d77-4724-a16e-fa47540d8378
+2026-08-27 22:52:15,416 INFO Parsed TXT: sample.txt
+2026-08-27 22:58:20,097 INFO Parsed TXT: sample.txt
+2026-08-27 22:58:56,841 INFO Parsed TXT: sample.txt
+2026-08-27 23:47:44,666 INFO Parsed TXT: sample.txt
+2026-08-27 23:50:58,152 INFO Parsed TXT: sample.txt
+2026-08-27 23:51:38,061 INFO Starting analysis for demo_contract.txt with contract_id sample-validation
+2026-08-27 23:51:38,089 INFO Parsed TXT: demo_contract.txt
+2026-08-27 23:51:42,530 INFO Saved FAISS index for contract sample-validation
+2026-08-27 23:51:56,558 INFO Starting analysis for demo_contract.txt with contract_id sample-validation-2
+2026-08-27 23:51:56,586 INFO Parsed TXT: demo_contract.txt
+2026-08-27 23:52:00,256 INFO Saved FAISS index for contract sample-validation-2
+2026-08-27 23:57:15,098 INFO Parsed TXT: sample.txt
+2026-08-27 23:57:15,113 INFO Saved FAISS index for contract a
+2026-08-27 23:57:15,113 INFO Loaded FAISS index for contract a
+2026-08-28 00:00:24,818 INFO Starting analysis for bcab1d148bc443d89e8e0a1b181213b7_Bharathkumar J.pdf with contract_id 127db385-b0d3-4d3a-ae0e-4ce37cea684e
+2026-08-28 00:00:24,820 ERROR PDF parse failure for bcab1d148bc443d89e8e0a1b181213b7_Bharathkumar J.pdf: Unable to extract text from the PDF.
+2026-08-28 00:00:24,821 ERROR Contract analysis failed: Unable to extract text from the PDF.
+2026-08-28 09:13:53,027 INFO Parsed TXT: sample.txt
+2026-08-28 09:13:53,054 INFO Saved FAISS index for contract a
+2026-08-28 09:13:53,054 INFO Loaded FAISS index for contract a
+2026-08-28 09:15:36,892 INFO Parsed TXT: sample.txt
+2026-08-28 09:15:36,911 INFO Saved FAISS index for contract a
+2026-08-28 09:15:36,911 INFO Loaded FAISS index for contract a
+2026-08-28 09:16:16,590 INFO Starting analysis for demo_contract.txt with contract_id integration-test
+2026-08-28 09:16:16,638 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:16:24,075 INFO Saved FAISS index for contract integration-test
+2026-08-28 09:17:19,055 INFO Parsed TXT: sample.txt
+2026-08-28 09:17:19,071 INFO Saved FAISS index for contract a
+2026-08-28 09:17:19,071 INFO Loaded FAISS index for contract a
+2026-08-28 09:24:14,861 INFO Parsed TXT: sample.txt
+2026-08-28 09:24:14,881 INFO Saved FAISS index for contract a
+2026-08-28 09:24:14,881 INFO Loaded FAISS index for contract a
+2026-08-28 09:25:03,586 INFO Parsed TXT: sample.txt
+2026-08-28 09:25:03,599 INFO Saved FAISS index for contract a
+2026-08-28 09:25:03,603 INFO Loaded FAISS index for contract a
+2026-08-28 09:25:25,527 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:25:49,273 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:26:07,039 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:26:34,190 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:26:34,514 INFO Saved FAISS index for contract a
+2026-08-28 09:26:34,515 INFO Loaded FAISS index for contract a
+2026-08-28 09:27:09,448 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:27:09,557 INFO Saved FAISS index for contract a
+2026-08-28 09:27:09,557 INFO Loaded FAISS index for contract a
+2026-08-28 09:27:29,705 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:27:29,786 INFO Parsed TXT: sample.txt
+2026-08-28 09:27:29,804 INFO Saved FAISS index for contract a
+2026-08-28 09:27:29,804 INFO Loaded FAISS index for contract a
+2026-08-28 09:34:43,336 INFO Parsed PDF with 1 pages: contract.pdf
+2026-08-28 09:34:43,352 INFO Parsed DOCX: contract.docx
+2026-08-28 09:35:03,803 INFO Starting analysis for demo_contract.txt with contract_id e2e-verification
+2026-08-28 09:35:03,851 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:35:08,337 INFO Saved FAISS index for contract e2e-verification
+2026-08-28 09:35:29,632 INFO Loaded FAISS index for contract e2e-verification
+2026-08-28 09:37:27,015 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:38:42,260 INFO Starting analysis for demo_contract.txt with contract_id e2e-verification
+2026-08-28 09:38:42,310 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:38:46,879 INFO Saved FAISS index for contract e2e-verification
+2026-08-28 09:38:46,922 INFO Loaded FAISS index for contract e2e-verification
+2026-08-28 09:52:42,134 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:52:42,246 INFO Parsed TXT: sample.txt
+2026-08-28 09:52:42,266 INFO Saved FAISS index for contract a
+2026-08-28 09:52:42,266 INFO Loaded FAISS index for contract a
+2026-08-28 09:56:15,231 INFO Parsed TXT: demo_contract.txt
+2026-08-28 09:56:15,303 INFO Parsed TXT: sample.txt
+2026-08-28 09:56:15,334 INFO Saved FAISS index for contract a
+2026-08-28 09:56:15,334 INFO Loaded FAISS index for contract a
+2026-08-28 09:58:47,581 INFO Starting analysis for d986802fb4c049c581838eab89870c3b.pdf with contract_id 3e4da8a5-5938-46ef-8d08-17ed067a2629
+2026-08-28 09:58:47,616 ERROR PDF parse failure for d986802fb4c049c581838eab89870c3b.pdf: Unable to extract text from the PDF.
+2026-08-28 09:58:47,619 ERROR Contract analysis failed: Unable to extract text from the PDF.
+2026-08-28 10:01:11,826 INFO Parsed TXT: sample.txt
+2026-08-28 10:01:11,887 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 10:14:44,812 INFO Parsed PDF with 1 pages: bcab1d148bc443d89e8e0a1b181213b7_Bharathkumar J.pdf
+2026-08-28 10:14:53,912 INFO Parsed TXT: demo_contract.txt
+2026-08-28 10:14:53,979 INFO Parsed TXT: sample.txt
+2026-08-28 10:14:54,016 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 10:14:54,030 INFO Saved FAISS index for contract a
+2026-08-28 10:14:54,030 INFO Loaded FAISS index for contract a
+2026-08-28 10:15:29,583 INFO Starting analysis for bcab1d148bc443d89e8e0a1b181213b7_Bharathkumar J.pdf with contract_id ocr-verification
+2026-08-28 10:15:31,010 INFO Parsed PDF with 1 pages: bcab1d148bc443d89e8e0a1b181213b7_Bharathkumar J.pdf
+2026-08-28 10:15:36,206 INFO Saved FAISS index for contract ocr-verification
+2026-08-28 10:16:46,626 INFO Starting analysis for aab7d9cfb684494889084dcc2d75ea2b.pdf with contract_id 56881638-cc93-4a34-a079-073898bb39be
+2026-08-28 10:16:46,990 ERROR Contract analysis failed: Scanned PDF detected, but Tesseract OCR is not installed or not on PATH.
+2026-08-28 10:17:37,920 INFO Parsed PDF with 1 pages: aab7d9cfb684494889084dcc2d75ea2b.pdf
+2026-08-28 10:17:40,621 INFO Parsed TXT: demo_contract.txt
+2026-08-28 10:17:40,702 INFO Parsed TXT: sample.txt
+2026-08-28 10:17:40,747 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 10:17:40,761 INFO Saved FAISS index for contract a
+2026-08-28 10:17:40,761 INFO Loaded FAISS index for contract a
+2026-08-28 10:20:17,524 INFO Starting analysis for b55da3294bb146a795b84da4ee1632e3.pdf with contract_id 10facc32-2744-4bc0-b11f-bed5ff1ba764
+2026-08-28 10:20:18,761 INFO Parsed PDF with 1 pages: b55da3294bb146a795b84da4ee1632e3.pdf
+2026-08-28 10:20:26,372 INFO Saved FAISS index for contract 10facc32-2744-4bc0-b11f-bed5ff1ba764
+2026-08-28 10:22:24,137 INFO Loaded FAISS index for contract 10facc32-2744-4bc0-b11f-bed5ff1ba764
+2026-08-28 10:23:53,064 INFO Starting analysis for d77114ef63e44c25bf74752670f9f361.pdf with contract_id f2e4c94b-1a27-4211-be94-2353bbf43ec4
+2026-08-28 10:23:53,083 INFO Parsed PDF with 2 pages: d77114ef63e44c25bf74752670f9f361.pdf
+2026-08-28 10:23:53,207 INFO Saved FAISS index for contract f2e4c94b-1a27-4211-be94-2353bbf43ec4
+2026-08-28 10:26:19,882 INFO Loaded FAISS index for contract f2e4c94b-1a27-4211-be94-2353bbf43ec4
+2026-08-28 11:29:51,791 INFO Parsed TXT: demo_contract.txt
+2026-08-28 11:29:51,885 INFO Parsed TXT: sample.txt
+2026-08-28 11:29:51,964 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 11:29:51,984 INFO Saved FAISS index for contract a
+2026-08-28 11:29:51,988 INFO Loaded FAISS index for contract a
+2026-08-28 11:30:30,854 INFO Parsed TXT: demo_contract.txt
+2026-08-28 11:30:30,932 INFO Parsed TXT: sample.txt
+2026-08-28 11:30:30,953 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 11:30:30,967 INFO Saved FAISS index for contract a
+2026-08-28 11:30:30,967 INFO Loaded FAISS index for contract a
+2026-08-28 11:31:52,399 INFO Parsed TXT: demo_contract.txt
+2026-08-28 11:31:52,524 INFO Parsed TXT: sample.txt
+2026-08-28 11:31:52,548 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 11:31:52,563 INFO Saved FAISS index for contract a
+2026-08-28 11:31:52,564 INFO Loaded FAISS index for contract a
+2026-08-28 11:33:36,929 INFO Starting analysis for ca76e932c46c4c1894eb32c119c6f1cf.pdf with contract_id 8d58e014-a07e-4be0-bf07-fb5ad2401686
+2026-08-28 11:33:36,985 INFO Parsed PDF with 3 pages: ca76e932c46c4c1894eb32c119c6f1cf.pdf
+2026-08-28 11:33:47,025 INFO Saved FAISS index for contract 8d58e014-a07e-4be0-bf07-fb5ad2401686
+2026-08-28 11:44:41,325 INFO Starting analysis for 836e8058d33c4cf9861852d27f5d6d62.pdf with contract_id a21f8d6b-3a04-4615-b673-135292e64f29
+2026-08-28 11:44:41,348 INFO Parsed PDF with 2 pages: 836e8058d33c4cf9861852d27f5d6d62.pdf
+2026-08-28 11:44:55,572 INFO Saved FAISS index for contract a21f8d6b-3a04-4615-b673-135292e64f29
+2026-08-28 12:04:59,823 INFO Starting analysis for fa81c168f9034eafb62f562f0754bb3f.pdf with contract_id 5668c794-cc11-4e50-aad4-8f5dc896ae84
+2026-08-28 12:04:59,841 INFO Parsed PDF with 3 pages: fa81c168f9034eafb62f562f0754bb3f.pdf
+2026-08-28 12:05:00,422 INFO Saved FAISS index for contract 5668c794-cc11-4e50-aad4-8f5dc896ae84
+2026-08-28 13:43:19,984 INFO Starting analysis for 72ed0a2f6f9443bd9936cceb39920fb6.pdf with contract_id ced41d8d-6f9e-49ee-9169-ae3ba6909296
+2026-08-28 13:43:20,054 INFO Parsed PDF with 3 pages: 72ed0a2f6f9443bd9936cceb39920fb6.pdf
+2026-08-28 13:43:20,713 INFO Saved FAISS index for contract ced41d8d-6f9e-49ee-9169-ae3ba6909296
+2026-08-28 13:44:17,141 INFO Loaded FAISS index for contract ced41d8d-6f9e-49ee-9169-ae3ba6909296
+2026-08-28 13:44:24,648 INFO Loaded FAISS index for contract ced41d8d-6f9e-49ee-9169-ae3ba6909296
+2026-08-28 13:55:48,881 INFO Parsed TXT: demo_contract.txt
+2026-08-28 13:55:48,996 INFO Parsed TXT: sample.txt
+2026-08-28 13:55:49,060 INFO Parsed PDF with 1 pages: scanned.pdf
+2026-08-28 13:55:49,075 INFO Saved FAISS index for contract a
+2026-08-28 13:55:49,078 INFO Loaded FAISS index for contract a
+2026-08-28 14:30:27,083 INFO Starting analysis for 617cbd2c8aca47e5ac437d489e2e0add.pdf with contract_id 62c62f15-0b9a-4afa-b73d-7e4026dcbdaf
+2026-08-28 14:30:27,095 INFO Parsed PDF with 3 pages: 617cbd2c8aca47e5ac437d489e2e0add.pdf
+2026-08-28 14:30:27,434 INFO Saved FAISS index for contract 62c62f15-0b9a-4afa-b73d-7e4026dcbdaf
+2026-08-29 10:48:31,889 INFO Starting analysis for 148782a9a4d74db1b17d5400d4f884a5.pdf with contract_id 8bdafbf9-0c5a-4df2-99c8-74a42f86bda2
+2026-08-29 10:48:31,913 INFO Parsed PDF with 2 pages: 148782a9a4d74db1b17d5400d4f884a5.pdf
+2026-08-29 10:49:00,710 INFO Saved FAISS index for contract 8bdafbf9-0c5a-4df2-99c8-74a42f86bda2

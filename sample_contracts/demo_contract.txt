@@ -1,0 +1,30 @@
+Synthetic demonstration contract — not legal advice.
+
+This Service Agreement (the "Agreement") is entered into between ABC Technologies Pvt Ltd ("Party A") and XYZ Solutions Pvt Ltd ("Party B") effective as of January 15, 2025.
+
+1. Payment Terms
+Party A shall pay Party B a monthly fee of $10,000 within 30 days of invoice. Late payments shall accrue interest at 1.5% per month.
+
+2. Confidentiality
+Each party shall keep confidential information strictly confidential and shall not disclose such information to third parties without prior written consent.
+
+3. Termination
+Either party may terminate this Agreement by providing thirty (30) days written notice.
+
+4. Liability
+The Service Provider shall have unlimited liability for all losses arising out of the performance of services under this Agreement.
+
+5. Indemnity
+The Service Provider shall indemnify the Customer against any claims arising from misuse of confidential information.
+
+6. Intellectual Property
+All intellectual property created under this Agreement shall be assigned to the Customer.
+
+7. Governing Law
+This Agreement shall be governed by the laws of the State of New York.
+
+8. Data Privacy
+The parties shall process personal data in accordance with applicable privacy laws.
+
+9. Renewal
+This Agreement will renew automatically for successive one-year terms unless either party provides written notice of non-renewal at least 30 days before expiry.
